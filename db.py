@@ -33,6 +33,7 @@ workstreams_list_delivery = [
 REWORK_TRIGGERS = {
     'Invalid Input Files', 'Process Iteration', 'Tool Issues',
     'Inconsistent Decisions', 'EQ - Oversight', 'GC - Oversight',
+    'RFI-Auditor Triggered',
 }
 # Misspellings already saved in the sheet → the correct trigger.
 REWORK_ALIASES = {'Invali Input Files': 'Invalid Input Files'}
