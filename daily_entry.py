@@ -252,13 +252,24 @@ def daily_entry_form():
             st.selectbox('Stage', options=['SOP Familiarisation', 'Exclusions Delineation', 'CEAs Delineation', 'Peer Review'],
                         index=None, placeholder='Select stage', key='stage')
 
-        elif workstream in ['Restratification - HIR', 'Restratification - NFMR']:
-            st.selectbox('Stage', options=['SOP Familiarisation', "Iterative Failing Grid Removal", "0.2ha Compilance", "1.5km Radius Check",
-                                        "Model Point Allocation", "Strata File Update",
-                                        "Topology / Geometry Check", "Peer Review"],
-                        index=None, placeholder='Select stage', key='stage')
         elif workstream in ['Restratification - Regen Check']:
-            st.selectbox('Stage', options = ['SOP Familiarisation', 'Preliminary Processing', 'Biomass Processing', 'Restrat Processing', 'Peer Review'], 
+            st.selectbox('Stage', options=['SOP Familiarisation', 
+                                           "Verifying Input Files", 
+                                           "Exclusion Area Removals",
+                                           "Itearive Removals",
+                                           "Compliance Checks (0.2ha, 1.5km Radius)", 
+                                           "Model Point Allocation",
+                                           "Preparing Deliverables", 
+                                           "Peer Review"],
+                        index=None, placeholder='Select stage', key='stage')
+        elif workstream in ['Restratification - HIR', 'Restratification - NFMR']:
+            st.selectbox('Stage', options = ['SOP Familiarisation', 
+                                           "Verifying Input Files", 
+                                           "Exclusion Area Removals",
+                                           "Compliance Checks (0.2ha, 1.5km Radius)", 
+                                           "Model Point Allocation",
+                                           "Preparing Deliverables", 
+                                           "Peer Review"], 
                         index = None, placeholder = 'Select stage', key = 'stage')
 
         elif workstream in ['AD Survey Packages']:
