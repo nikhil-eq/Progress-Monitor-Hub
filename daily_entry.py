@@ -292,7 +292,8 @@ def daily_entry_form():
                                             'AD Biomass Maps', 
                                             'Stratification File Review', 
                                             '10m Value Analysis - .plo vs .pld files', 
-                                            'Paddock, Water Points and Tracks Updates'], 
+                                            'Paddock, Water Points and Tracks Updates', 
+                                            'Phase1 - Data Cleansing'], 
                         index = None, key = 'stage')
             
 
